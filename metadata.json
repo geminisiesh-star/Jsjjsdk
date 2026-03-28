@@ -1,0 +1,5 @@
+{
+  "name": "WiFi Virtual 5G",
+  "description": "Aplicación PWA para simular una conexión de internet virtual 5G.",
+  "requestFramePermissions": []
+}
